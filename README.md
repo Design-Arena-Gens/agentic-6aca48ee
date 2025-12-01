@@ -1,3 +1,21 @@
+# Agentic Next.js App
+
+Aplicación mínima creada automáticamente con Next.js (App Router) y desplegable en Vercel.
+
+## Desarrollo
+
+```bash
+npm install
+npm run dev
+```
+
+## Producción
+
+```bash
+npm run build
+npm start
+```
+
 # AI-Generated Project
 
 This project was automatically generated using AI-powered code generation tools.

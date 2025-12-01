@@ -1,0 +1,126 @@
+:root {
+  --bg: #0b0f19;
+  --bg2: #0f1424;
+  --text: #e6eefb;
+  --muted: #a6b0c2;
+  --brand: #6ee7ff;
+  --brand-ink: #00151a;
+  --card: #121a2b;
+  --border: #1d2740;
+  --accent: #9d7dff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 15, 25, 0.6);
+  backdrop-filter: blur(8px);
+}
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+.brand {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+.nav a {
+  color: var(--muted);
+  margin-left: 16px;
+  text-decoration: none;
+}
+.nav a:hover {
+  color: var(--text);
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  margin-top: 64px;
+  padding: 28px 0;
+  color: var(--muted);
+}
+
+.hero {
+  padding: 64px 0 24px;
+}
+.hero h1 {
+  font-size: 56px;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 12px 0;
+}
+.lead {
+  font-size: 18px;
+  color: var(--muted);
+  margin: 0 0 28px 0;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+}
+.card-title {
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.clock {
+  font-variant-numeric: tabular-nums;
+  font-size: 36px;
+}
+
+.cta-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  text-decoration: none;
+}
+.button.primary {
+  background: linear-gradient(135deg, var(--brand), var(--accent));
+  color: var(--brand-ink);
+  border: none;
+}
+.button:hover {
+  transform: translateY(-1px);
+}
